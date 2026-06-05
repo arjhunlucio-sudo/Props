@@ -4,7 +4,7 @@ export default {
         selectedProduct: {
             type: Object
         }
-    },
+    },  
     methods: {
         closeModal() {
             this.$emit('cancelModal')

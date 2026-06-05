@@ -1,43 +1,52 @@
-<script >
+<script>
 import Nav from './components/Nav.vue';
 import Home from './components/Home.vue';
 import Modal from './components/Modal.vue';
 import Cart from './components/Cart.vue';
-
-export default{
-  components:{
-      Nav,
-      Home,
-      Modal,
-      Cart
-
+import History from './components/History.vue';
+export default {
+  components: {
+    Nav,
+    Home,
+    Modal,
+    Cart,
+    History
   },
-  data(){
-    return{
-      showAddModal:false,
+  data() {
+    return {
+      showAddModal: false,
       currentPage: 'Home',
-      cart: []
+      cart: [],
+      searchBar: '',
+      history: [],
     }
   },
-  methods:{
-    addModal(){
-      this.showAddModal=true;
+  methods: {
+    addModal() {
+      this.showAddModal = true;
     },
-    changePage(page){
+    changePage(page) {
       this.currentPage = page;
     },
-    add(product){
-        this.cart.push({...product})
+    add(product) {
+      this.cart.push({ ...product })
+    },
+    handleSearch(search) {
+      this.searchBar = search
+    },
+    handleCheckout(product) {
+      this.history.push({ ...product })
     }
-  
-
   }
+  
 }
 
 </script>
 
 <template>
-  <Nav @openAddModal="showAddModal= true" @goToPage="changePage"/>
-  <Home v-if="currentPage === 'Home'" :addingProduct="showAddModal" @close-Modal="showAddModal = false" @addToCart="add"/>
-  <Cart v-if="currentPage === 'Cart'" :cartItems="cart" />
+  <Nav @openAddModal="showAddModal = true" @goToPage="changePage" @search="handleSearch" />
+  <Home v-if="currentPage === 'Home'" :addingProduct="showAddModal" @close-Modal="showAddModal = false" @addToCart="add"
+    :searchBar="searchBar" />
+  <Cart v-if="currentPage === 'Cart'" :cartItems="cart" @history="handleCheckout" />
+  <History v-if="currentPage === 'History'" :historyItems="history" />
 </template>

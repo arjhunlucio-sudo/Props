@@ -4,20 +4,27 @@ export default {
     cartItems: {
       type: Array
     }
+  },
+  methods: {  
+    checkOut(item) {
+      this.$emit('history', item)
+    }
   }
 }
 
 </script>
 <template>
-  <div class="flex justify-center  w-full h-15 items-center gap-3">
+  <div class="flex justify-center absolute top-41  w-full h-15 items-center gap-3">
     <button class="text-xl hover:underline hover:text-white cursor-pointer">Cart ></button>
     <button class="text-xl hover:underline hover:text-white cursor-pointer text-gray-500">Place Order ></button>
     <button class="text-xl hover:underline hover:text-white cursor-pointer text-gray-500">Pay ></button>
-    <button class="text-xl hover:underline hover:text-white cursor-pointer text-gray-500">Order Complete></button>
+    <button class="text-xl hover:underline hover:text-white cursor-pointer text-gray-500">Order Complete  
+      ></button>
   </div>
-    <div class=" absolute top-30 gap-5  w-full p-30 h-auto">
-      <h1 class="font-black text-6xl">YOUR CART</h1>
-      <div class="flex  border-2 bg-white w-100 gap-3 mt-5" v-for="item in cartItems">
+  <div class=" absolute top-28 gap-5 w-full p-25 h-auto">
+    <h1 class="font-black text-5xl">YOUR CART</h1>
+    <div class="grid grid-cols-3 grid-rows-2">
+      <div class="flex   border-3 border-pink-300 bg-white w-100 gap-3 mt-5" v-for="item in cartItems">
         <img :src="item.image" alt="" class="w-30 h-30">
         <div class="flex-cols">
           <h1 class="text-2xl">{{ item.name }}</h1>
@@ -40,12 +47,14 @@ export default {
             </svg>
           </div>
           <div class="flex gap-3 justify-center mt-1 ">
-            <button class="bg-blue-200 rounded-full w-30 hover:scale-106 hover:shadow-xl/10 rounded-xl cursor-pointer hover:text-white">Buy</button>
-            <button class="bg-red-200 rounded-full w-30 hover:scale-106 hover:shadow-xl/10 rounded-xl cursor-pointer hover:text-white">Cancel</button>
+            <button @click="checkOut(item)"
+              class="bg-blue-200 rounded-full w-30 hover:scale-106 hover:shadow-xl/10 rounded-xl cursor-pointer hover:text-white">Place Order</button>
+            <button
+              class="bg-red-200 rounded-full w-30 hover:scale-106 hover:shadow-xl/10 rounded-xl cursor-pointer hover:text-white">Cancel
+              Order</button>
           </div>
         </div>
       </div>
     </div>
-
-
+  </div>
 </template>
