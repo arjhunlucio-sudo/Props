@@ -20,230 +20,285 @@ export default {
             items: [
                 {
                     id: 1,
-                    image: 'https://img.ltwebstatic.com/images3_ccc/2024/09/24/7c/1727143741fa3016d368686a9d300643bab3a3500b_thumbnail_240x.webp',
-                    name: 'Womens',
+                    image: 'https://th.bing.com/th/id/OIP.ELKpdtHi4l-BPp829dASoAHaLH?w=115&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3',
+                    name: 'Sony',
                 },
                 {
                     id: 2,
-                    image: 'https://img.ltwebstatic.com/images3_ccc/2024/09/24/36/17271439393da86968c0022fe410b1123f8a4e01fc_thumbnail_240x.webp',
-                    name: 'Curve',
+                    image: 'https://cdn.mos.cms.futurecdn.net/qtFErSeY9zgKCUgh9nvj77-1024-80.jpg',
+                    name: 'Nokia',
                 },
                 {
                     id: 3,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/17/af/1776428065ec94e5d0e8ab7b4ead1d198efce6b266_thumbnail_240x.webp',
-                    name: 'Kids',
+                    image: 'https://th.bing.com/th/id/OIP.tM8udqxxOO8roL4vKIyufwHaHa?w=199&h=199&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3',
+                    name: 'Matorola',
                 },
                 {
                     id: 4,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/16/e4/177634559311e4543404c0ef9820d172081aee8ddd_thumbnail_240x.webp',
-                    name: 'Men',
+                    image: 'https://th.bing.com/th/id/OIP.qoGKxse28XKHyq3C8cMz7gHaHa?w=240&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3',
+                    name: 'Apple',
                 },
                 {
                     id: 5,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/16/59/1776343339eec4b1b9cae5c69bc0be6a5ecde33246_thumbnail_240x.webp',
-                    name: 'Sports',
+                    image: 'https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1724299274550/c3ec6883e368956ed04f64504e860273.png',
+                    name: 'Vivo',
                 },
                 {
                     id: 6,
-                    image: 'https://img.ltwebstatic.com/images3_ccc/2024/09/24/b5/1727144603913866589eec5507ae8c5890638c9ff8_thumbnail_240x.webp',
-                    name: 'Health',
+                    image: 'https://th.bing.com/th/id/OIP.iXg_yZUpcO-Cmc2bWZNIIQHaHa?w=192&h=191&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3',
+                    name: 'Realme',
                 },
                 {
                     id: 7,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/21/e0/17767701646568e0a18ac3ec0d6dcbdbdf0a280e37_thumbnail_240x.webp',
-                    name: ' School',
+                    image: 'https://th.bing.com/th?q=Samsung+Phones+S24+Ultra&w=120&h=120&c=1&rs=1&qlt=70&r=0&o=7&cb=1&dpr=1.3&pid=InlineBlock&rm=3&mkt=en-PH&cc=PH&setlang=en&adlt=moderate&t=1&mw=247',
+                    name: 'Samsung',
                 },
                 {
                     id: 8,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/22/9d/17768528024f3d91f80370a3b4d7a5cdccbdd23a0f_thumbnail_240x.webp',
-                    name: 'Denim',
+                    image: 'https://th.bing.com/th/id/OIP.umMa7afVot9vaPOaxEgT5wAAAA?w=257&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3',
+                    name: 'Dell',
                 },
                 {
                     id: 9,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/17/02/17764124297fa1fa32d6c7eb72d39177a272f2c9fa_thumbnail_240x.webp',
-                    name: 'Jewelry ',
+                    image: 'https://th.bing.com/th/id/OIP.2wGBbYzAIsoFm-wklrijIwAAAA?w=203&h=279&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3',
+                    name: 'Oppo',
                 },
                 {
                     id: 10,
-                    image: 'https://img.ltwebstatic.com/images3_ccc/2024/09/24/19/1727146149b1c6502230ce98a864b2f69f433421b9_thumbnail_240x.webp',
-                    name: 'Tops',
+                    image: 'https://th.bing.com/th/id/OIP.DPvAWPvU-dnimp86pJzJKQHaHa?w=168&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3',
+                    name: 'Xiaomi',
                 },
                 {
                     id: 11,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/09/9e/1775727969922b630be486dee48f2073369927247a_thumbnail_240x.webp',
-                    name: ' Maternity',
+                    image: 'https://th.bing.com/th/id/OIP.5qGRDcIBbzeZ1QAmq8oHPwHaHa?w=193&h=193&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3',
+                    name: 'Redmi',
                 },
                 {
                     id: 12,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/22/c5/1776852852a8c460238bf0da618f2b30a8bd543cff_thumbnail_240x.webp',
-                    name: 'Beachwear',
+                    image: 'https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc4/Xiaomi_Poco_M7_5G.jpg',
+                    name: 'Poco',
                 },
                 {
                     id: 13,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/17/bd/1776416013b0d32a0ead916524ce00b554de52cad3_thumbnail_240x.webp',
-                    name: 'Shoes',
+                    image: 'https://tse1.mm.bing.net/th/id/OIP.Um57FA9z9XXg0rJ3ExJ1HgHaHa?r=0&pid=ImgDet&w=182&h=182&c=7&dpr=1.3&o=7&rm=3',
+                    name: 'Huawei',
                 },
                 {
                     id: 14,
-                    image: 'https://img.ltwebstatic.com/v4/p/pics1/2026/04/17/6f/1776407810149250d7d1b1846236e85e93522e04f2_thumbnail_240x.webp',
-                    name: ' Accessories',
+                    image: 'https://th.bing.com/th/id/OIP.GOHM0ixLlI-pjPumQKKwogHaHa?w=159&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3',
+                    name: 'Motorola',
                 },
-                {
-                    id: 15,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/17/ec/177641454163a28d2f3b99fedad906f57fb649ecb0_thumbnail_240x.webp',
-                    name: 'Customization',
-                },
-                {
-                    id: 16,
-                    image: 'https://img.ltwebstatic.com/images3_ccc/2024/09/24/73/172714283861b3b372c8fd432590cd8c831221cc1f_thumbnail_240x.webp',
-                    name: 'Dressess',
-                },
-                {
-                    id: 17,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/16/29/1776343747e796e46a67953920a0804ee6be38dafb_thumbnail_240x.webp',
-                    name: 'Sleepware',
-                },
-                {
-                    id: 18,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/21/e2/1776773276299a0a4b6de40b15a96e217931d4edf3_thumbnail_240x.webp',
-                    name: 'Living',
-                },
-                {
-                    id: 19,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/22/ef/1776852428883579bd0671aa12e8d42ca18dbc2f03_thumbnail_240x.webp',
-                    name: 'buttoms',
-                },
-                {
-                    id: 20,
-                    image: 'https://img.ltwebstatic.com/images3_ccc/2024/09/30/27/17276801731c9ab9b2809b616acdf3429007b25ad9_thumbnail_240x.webp',
-                    name: 'Co-ords',
-                },
-                {
-                    id: 21,
-                    image: 'https://img.ltwebstatic.com/v4/p/abc/2026/04/17/6c/1776427832b1665d2e8f6fedd8a4e43a3a9951e9d3_thumbnail_240x.webp',
-                    name: 'pets'
-                }
             ],
             products: [
                 {
                     id: 1,
-                    image: 'https://img.ltwebstatic.com/v4/p/abccv/2026/04/16/e4/177634559311e4543404c0ef9820d172081aee8ddd_thumbnail_240x.webp',
-                    name: 'Men',
-                    price: '$200'
+                    image: 'https://www.apple.com/v/iphone/home/cj/images/overview/select/iphone_17pro__t1j902iw6kya_large_2x.jpg',
+                    name: 'iPhone 17 Pro',
+                    price: '$5,000'
                 },
                 {
                     id: 2,
-                    image: 'https://tse2.mm.bing.net/th/id/OIP.55zMtv4FyAVmql-aem7jvQHaJ3?r=0&cb=thfvnextfalcon&pid=ImgDet&w=179&h=238&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Summer New ',
-                    price: '$1000'
+                    image: 'https://www.apple.com/v/iphone/home/cj/images/overview/select/iphone_air__b5qmgl05ojyq_large_2x.jpg',
+                    name: 'iPhone Air',
+                    price: '$600'
                 },
                 {
                     id: 3,
-                    image: 'https://tse1.mm.bing.net/th/id/OIP.WaKfKRMslfOkPzbfAJLAeQAAAA?r=0&cb=thfvnextfalcon&pid=ImgDet&w=179&h=237&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Top Strapless ',
-                    price: '$300'
-                },
-                {
-                    id: 4,
-                    image: 'https://www.bing.com/th/id/OIP.ANCw6DfH_VD5LUNm3sEgZQHaJ2?w=188&h=250&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2',
-                    name: 'BizChic Burgundy',
-                    price: '$400'
-                },
-                {
-                    id: 5,
-                    image: 'https://www.bing.com/th/id/OIP.dby2phE3VaeQ7mUskDaxxgAAAA?w=188&h=188&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2',
-                    name: 'Womens Casual',
-                    price: '$100'
-                },
-                {
-                    id: 6,
-                    image: 'https://www.bing.com/th/id/OIP.xz8kHSthXxKMvQH5LwOjYQHaHa?w=188&h=188&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2',
-                    name: 'New Casual ',
+                    image: 'https://www.apple.com/ph/iphone/home/images/overview/select/iphone_17__fb1277oq3eaa_large_2x.jpg',
+                    name: 'iphone 17',
                     price: '$700'
                 },
                 {
+                    id: 4,
+                    image: 'https://www.apple.com/ph/iphone/home/images/overview/select/iphone_17e__cq5ygzct314y_large_2x.jpg',
+                    name: 'Iphone 17e',
+                    price: '$800'
+                },
+                {
+                    id: 5,
+                    image: 'https://www.apple.com/ph/iphone/home/images/overview/select/iphone_16__b6tkv86m2gc2_large_2x.jpg',
+                    name: 'iphone 16',
+                    price: '$1,200'
+                },
+                {
+                    id: 6,
+                    image: 'https://image01.realme.net/general/20250519/174763599538355c57e65656a4f99939db35a2a7caf04.png.webp',
+                    name: 'Realme GT7',
+                    price: '$300'
+                },
+                {
                     id: 7,
-                    image: 'https://tse2.mm.bing.net/th/id/OIP.oj0pDvoIh2MTTEzgSzuSMQHaJ3?r=0&cb=thfvnextfalcon&pid=ImgDet&w=174&h=231&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Firerie Womens',
+                    image: 'https://image01.realme.net/general/20240614/1718352238234f433cf42b1964c1683e1b86967985135.png.webp',
+                    name: 'Realme GT6',
                     price: '$200'
                 },
                 {
                     id: 8,
-                    image: 'https://th.bing.com/th/id/R.bf77f41a1cd24de0b6413fe9d9883095?rik=MG%2f3hLu%2fnIz3ug&riu=http%3a%2f%2fimg.ltwebstatic.com%2fimages3_pi%2f2022%2f02%2f28%2f164603194691f8a46fc92b1a9d58d2b0b77fcb1578.jpg&ehk=dPTkVXHp%2bh2as6LN6ztJidz5DSaWaDVuLa9TGGbG%2brg%3d&risl=&pid=ImgRaw&r=0',
-                    name: 'Womens Fitted ',
+                    image: 'https://image01.realme.net/general/20251111/1762855659571a8ee58ae96614b33bd263b8387f28448.webp',
+                    name: 'Realme C85',
                     price: '$120'
                 },
                 {
                     id: 9,
-                    image: 'https://tse1.mm.bing.net/th/id/OIP.kwOZIyhPKisbQVSXg-RKkAHaJ2?r=0&cb=thfvnextfalcon&pid=ImgDet&w=174&h=230&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Woven Summer ',
-                    price: '$100'
+                    image: 'https://tse1.mm.bing.net/th/id/OIP.dN6aqMkl5yIo3trYBW-0sQHaHa?r=0&pid=ImgDet&w=179&h=179&c=7&dpr=1.3&o=7&rm=3',
+                    name: 'Nokia',
+                    price: '$200'
                 },
                 {
                     id: 10,
-                    image: 'https://tse3.mm.bing.net/th/id/OIP.lWEFXRuC07n6Pu8PoLSyQgHaJv?r=0&cb=thfvnextfalcon&pid=ImgDet&w=174&h=229&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Button Cardigan',
-                    price: '$300'
+                    image: 'https://www.cnet.com/a/img/resize/18666dd18f93b0ac2af4f17af009803958427369/hub/2013/07/12/9b6b27ae-6788-11e3-846b-14feb5ca9861/sc009.jpg?auto=webp&width=1200',
+                    name: 'Nokia',
+                    price: '$900'
                 },
                 {
                     id: 11,
-                    image: 'https://tse4.mm.bing.net/th/id/OIP.7qu2kfggwfwGGHYLA9_ZxgAAAA?r=0&cb=thfvnextfalcon&pid=ImgDet&w=182&h=241&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Simple Style ',
-                    price: '$300'
+                    image: 'https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/plp-x/phones-v5/product-shelf-and-pop-up/view-all/all-pura80-ultra.jpg',
+                    name: 'HUAWEI Pura 80 Ultra',
+                    price: '$800'
                 },
                 {
                     id: 12,
-                    image: 'https://tse4.mm.bing.net/th/id/OIP.I7F012_o0s4VEtHg06mtIAAAAA?r=0&cb=thfvnextfalcon&pid=ImgDet&w=182&h=241&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Women Minimalist',
-                    price: '$300'
+                    image: 'https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/plp-x/phones-v5/0507-2026-huawei-innovative-product-launch/product-shelf-and-pop-up/view-all/all-nova15-max.jpg',
+                    name: 'HUAWEI nova 15 Max',
+                    price: '$600'
                 },
                 {
                     id: 13,
-                    image: 'https://tse1.mm.bing.net/th/id/OIP.OvzWcDN_6-dLjbAW8s4Q4wHaJ3?r=0&cb=thfvnextfalcon&pid=ImgDet&w=182&h=242&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'DAZY Casual  ',
-                    price: '$300'
+                    image: 'https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/plp-x/phones-v5/0919-2025-huawei-innovative-product-launch/product-shelf-and-pop-up/view-all/all-huawei-nova14-pro.png',
+                    name: 'HUAWEI nova Max',
+                    price: '$700'
                 },
                 {
                     id: 14,
-                    image: 'https://tse2.mm.bing.net/th/id/OIP.HxCjaho2mfydt_Mv88HnWwAAAA?r=0&cb=thfvnextfalcon&pid=ImgDet&w=182&h=182&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Casual Pleated',
-                    price: '$300'
+                    image: 'https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/plp-x/phones/winter-2024-new-product-launch/phones-new/images/all-phones/all-huawei-nova13-pro.png',
+                    name: 'HUAWEI nova Pro Max',
+                    price: '$400'
                 },
                 {
                     id: 15,
-                    image: 'https://tse1.mm.bing.net/th/id/OIP.Cry0089O4tsB0Rr6pkQSWgHaJ3?r=0&cb=thfvnextfalcon&pid=ImgDet&w=182&h=241&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Elegant Casual',
-                    price: '$300'
+                    image: 'https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/plp-x/phones-v5/product-shelf-and-pop-up/view-all/all-nova-y73.jpg',
+                    name: 'HUAWEI nova Y73',
+                    price: '$700'
                 },
                 {
                     id: 16,
-                    image: 'https://i.pinimg.com/originals/13/75/72/13757206e946c088e1de7a9975313e84.jpg',
-                    name: 'Elegant Casual',
-                    price: '$300'
+                    image: 'https://i02.appmifile.com/957_item_ph/14/04/2026/c57c1a026f14a131db4edc3da63b8e36.png?thumb=1&w=1000&f=webp&q=85',
+                    name: 'Xiomi 14',
+                    price: '$900'
                 },
                 {
                     id: 17,
-                    image: 'https://ae01.alicdn.com/kf/S04809b3629c44054a3dda8b60cdff25eH.jpg',
-                    name: 'Elegant Casual',
-                    price: '$300'
+                    image: 'https://s.alicdn.com/@sc04/kf/Hd76de0288b5f44719aff2c18d4abfb8dC.jpg',
+                    name: 'Xiomi 15',
+                    price: '$500'
                 },
                 {
                     id: 18,
-                    image: 'https://tse3.mm.bing.net/th/id/OIP.6l92QAwOxgnvQyfvUch7pwAAAA?r=0&cb=thfvnextfalcon&pid=ImgDet&w=179&h=237&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Elegant Casual',
-                    price: '$300'
+                    image: 'https://mobera.in/cdn/shop/files/Xiaomi_17_Pro_Max.jpg?v=1758863546&width=1206',
+                    name: 'Xiomi 16',
+                    price: '$700'
                 },
                 {
                     id: 19,
-                    image: 'https://tse1.mm.bing.net/th/id/OIP.OzppAbnu8upGOeAes2hs8AHaHa?r=0&cb=thfvnextfalcon&pid=ImgDet&w=179&h=179&c=7&dpr=1.3&o=7&rm=3',
-                    name: 'Elegant Casual',
-                    price: '$300'
+                    image: 'https://i02.appmifile.com/147_item_ph/14/04/2026/d8a38ab7a4d93ef31c0cf1c1cdfc5fb5.png?thumb=1&w=400&f=webp&q=85',
+                    name: 'Xiomi 17T',
+                    price: '$600'
                 },
                 {
                     id: 20,
-                    image: 'https://thfvnext.bing.com/th/id/OIP.WBl5L-WqneuENFKrmJJxdQHaJo?w=145&h=150&c=6&r=0&o=7&cb=thfvnextfalcon&dpr=1.3&pid=1.7&rm=3',
-                    name: 'Elegant Casual',
+                    image: 'https://i02.appmifile.com/694_item_ph/15/04/2026/60e33fe864a327327a23f53ddcb48a1d.png?thumb=1&w=1000&f=webp&q=85',
+                    name: 'Xiomi 18',
+                    price: '$400'
+                },
+                {
+                    id: 21,
+                    image: 'https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a6-series/b4/nvigation/a6s/440-440-white.png',
+                    name: 'Oppo A6s 5G',
+                    price: '$800'
+                },
+                {
+                    id: 22,
+                    image: 'https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/find-n6-en/navigation/440-440-orange.png',
+                    name: 'Oppo Find N6',
+                    price: '$900'
+                },
+                {
+                    id: 23,
+                    image: 'https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a6-series/b4/nvigation/a6/440-440-pink.png',
+                    name: 'Oppo A6',
+                    price: '$400'
+                },
+                {
+                    id: 24,
+                    image: 'https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/find-x9-ultra-x9s-en/find-x9-ultra/navigation/440-440-brown.png',
+                    name: 'Oppo find X9s Ultra',
+                    price: '$600'
+                },
+                {
+                    id: 25,
+                    image: 'https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/find-x9-ultra-x9s-en/find-x9s/navigation/440-440-orange.png',
+                    name: 'Oppo find X9s',
                     price: '$300'
+                },
+                {
+                    id: 26,
+                    image: 'https://images.samsung.com/is/image/samsung/p6pim/ph/s2602/gallery/ph-galaxy-s26-s942-578636-sm-s942bzdqphl-thumb-550888813?$Q90_330_330_F_PNG$',
+                    name: 'Galaxy Ultra',
+                    price: '$500'
+                },
+                {
+                    id: 27,
+                    image: 'https://images.samsung.com/is/image/samsung/p6pim/ph/sm-a576bdbsphl/gallery/ph-galaxy-a57-5g-sm-a576-sm-a576bdbsphl-thumb-551744681?$Q90_330_330_F_PNG$',
+                    name: 'Galaxy A57',
+                    price: '$800'
+                },
+                {
+                    id: 28,
+                    image: 'https://images.samsung.com/is/image/samsung/p6pim/ph/s2602/gallery/ph-galaxy-s26-ultra-s948-sm-s948bzvcphl-thumb-550801714?$Q90_330_330_F_PNG$',
+                    name: 'Galaxy S27',
+                    price: '$400'
+                },
+                {
+                    id: 29,
+                    image: 'https://images.samsung.com/is/image/samsung/p6pim/ph/sm-a376bzwtphl/gallery/ph-galaxy-a37-5g-sm-a376-sm-a376bzwtphl-thumb-551717156?$Q90_330_330_F_PNG$',
+                    name: 'Galaxy A37 5G',
+                    price: '$300'
+                },
+                {
+                    id: 30,
+                    image: 'https://images.samsung.com/is/image/samsung/p6pim/ph/sm-s731bdbhphl/gallery/ph-galaxy-s25-fe-sm-s731-sm-s731bdbhphl-thumb-548874752?$Q90_330_330_F_PNG$',
+                    name: 'Galaxy A25',
+                    price: '$600'
+                },
+                {
+                    id: 31,
+                    image: 'https://m.media-amazon.com/images/I/71oXhyGDd+L.jpg',
+                    name: 'Galaxy A25',
+                    price: '$200'
+                },
+                {
+                    id: 32,
+                    image: 'https://tse1.mm.bing.net/th/id/OIP.i3NEz7MRiufKld6Lk5yxJwHaHa?r=0&pid=ImgDet&w=182&h=182&c=7&dpr=1.3&o=7&rm=3',
+                    name: 'Galaxy A25',
+                    price: '$300'
+                },
+                {
+                    id: 33,
+                    image: 'https://tse3.mm.bing.net/th/id/OIP.xoa2ROGE0_Ppo4QuhrlbhAHaHa?r=0&pid=ImgDet&w=179&h=179&c=7&dpr=1.3&o=7&rm=3',
+                    name: 'Galaxy A25',
+                    price: '$700'
+                },
+                {
+                    id: 34,
+                    image: 'https://tse2.mm.bing.net/th/id/OIP.locsK-OzIvcihnsGGVf3ggHaHa?r=0&pid=ImgDet&w=179&h=179&c=7&dpr=1.3&o=7&rm=3',
+                    name: 'Galaxy A25',
+                    price: '$500'
+                },
+                {
+                    id: 35,
+                    image: 'https://helios-i.mashable.com/imagery/articles/00C9BesLj4oPUojT75KxFna/images-1.fill.size_2000x2000.v1611725225.jpg',
+                    name: 'Galaxy A25',
+                    price: '$1,000'
                 },
             ],
             currentIndex: 0,
@@ -282,49 +337,50 @@ export default {
 }
 </script>
 <template>
-    <div class="w-full h-auto p-6">
-        <div class=" w-full h-100 flex mt-1 p-4 px-15 mt-40  ">
+    <div class="w-full h-auto p-4">
+        <div class=" w-full h-100 flex mt-1 p-2 px-15 mt-40">
             <div class="flex justify-between gap-3">
                 <div class="flex-cols">
                     <img class="w-110 mt-3 rounded-md h-20"
-                        src="https://img.ltwebstatic.com/v4/j/ccc/2025/10/17/5e/1760708413a42eb96259480787c867827ad00e5e23_thumbnail_624x.webp"
+                        src="https://tse1.mm.bing.net/th/id/OIP.AqjEF1TOzkrF4On_LV0qmwHaEK?r=0&pid=ImgDet&w=182&h=102&c=7&dpr=1.3&o=7&rm=3"
                         alt="">
-                    <h1 class="absolute top-60 bg-black h-10  text-white font-black px-2 text-2xl">New Arrivals</h1>
+                    <h1 class="absolute top-57 bg-black h-10  text-white font-black px-2 text-2xl">New Arrivals</h1>
                     <img class="w-110 mt-3 rounded-md h-20"
-                        src="https://img.ltwebstatic.com/v4/j/ccc/2025/10/17/53/17607084876d376433a983b2d6b7bbb6b60eccf21a_thumbnail_624x.webp"
+                        src="https://th.bing.com/th/id/OIP.uB47EW1iiS0rsNzIJTnOOgHaE8?w=324&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
                         alt="">
-                    <h1 class="absolute top-83 bg-black h-10  text-white font-black px-2 text-2xl">Clearane Sale</h1>
+                    <h1 class="absolute top-80 bg-black h-10  text-white font-black px-2 text-2xl">Clearane Sale</h1>
                     <img class="w-110 mt-3 rounded-md h-20"
-                        src="https://img.ltwebstatic.com/v4/j/ccc/2025/10/17/fc/176070846252da046587fd082cc53509b5f3403197_thumbnail_624x.webp"
+                        src="https://www.androidauthority.com/wp-content/uploads/2024/01/Samsung-Galaxy-S24-Family-5.jpg"
                         alt="">
-                    <h1 class="absolute top-105 bg-black h-10  text-white font-black px-2 text-2xl">All under $199</h1>
+                    <h1 class="absolute top-102 bg-black h-10  text-white font-black px-2 text-2xl">All under $199</h1>
                 </div>
                 <div class="border rounded-md w-160 h-65 mt-4">
                     <img class="w-160 h-65 rounded-md"
-                        src="https://www.creativefabrica.com/wp-content/uploads/2022/11/15/Gold-Decorative-a-to-Z-Alphabets-Designs-Graphics-46763708-1.jpg"
+                        src="https://media.istockphoto.com/id/2214019937/photo/asian-senior-couple-using-and-selecting-smartphone-in-modern-electronics-store.jpg?s=612x612&w=0&k=20&c=AxUDwrjFkC5kZCf2fVW4js5ncGz0eqShPH_hjEDdNMg="
                         alt="">
                 </div>
                 <div class="flex-cols">
                     <img class="w-110 mt-3 rounded-md h-20"
-                        src="https://img.ltwebstatic.com/v4/j/ccc/2025/09/17/29/1758095074fdd26c63e5a8200e399ad8c0562e4027_thumbnail_624x.webp"
+                        src="https://images.unsplash.com/photo-1616410011236-7a42121dd981?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8aXBob25lfGVufDB8fDB8fHww"
                         alt="">
-                    <h1 class="absolute top-60  h-10  text-white font-black px-30 text-2xl">Shein <span
-                            class="text-xl font-bold">Brands</span></h1>
+                    <h1 class="absolute top-60  h-10  text-white font-black px-30 text-2xl">Apple <span
+                            class="text-xl font-bold">Brand</span></h1>
                     <img class="w-110 mt-3 rounded-md h-20"
-                        src="https://img.ltwebstatic.com/v4/j/ccc/2025/09/17/b9/1758095086617214a200c1621e5e34cbc5a13a96e2_thumbnail_624x.webp"
+                        src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                         alt="">
-                    <h1 class="absolute top-82 px-39 h-10  text-white font-black px-2 text-2xl">Aloruh</h1>
+                    <h1 class="absolute top-82 px-39 h-10  text-white font-black px-2 text-2xl">Samsung</h1>
                     <img class="w-110 mt-3 rounded-md h-20"
-                        src="https://img.ltwebstatic.com/v4/j/ccc/2025/09/17/45/1758095095bf236c08bca26278e0dc28c141e33a30_thumbnail_624x.webp"
+                        src="https://images.unsplash.com/photo-1719945421298-f03d3d80c3e1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHZpdm8lMjBwaG9uZXxlbnwwfHwwfHx8MA%3D%3D"
                         alt="">
-                    <h1 class="absolute top-105 px-39 h-10  text-white font-black px-2 text-2xl">Elenzga</h1>
+                    <h1 class="absolute top-105 px-39 h-10  text-white font-black px-2 text-2xl">Vivo</h1>
                 </div>
             </div>
         </div>
-        <div class="w-full h-auto flex items-center ">
+        
+        <div class="w-full h-auto flex items-center justify-center absolute top-130 ">
             <div class="grid grid-cols-7 grid-rows-3 gap-10">
                 <div class=" w-40 h-30" v-for="item in items" :key="item.id">
-                    <div class=" flex items-center hover:scale-106 hover:shadow-xl/10 rounded-xl cursor-pointer">
+                    <div class=" flex items-center hover:scale-106 cursor-pointer">
                         <img class="h-30 w-30" :src="item.image" alt="">
                         <div>
                             <h1 class="text-sml">{{ item.name }}</h1>
@@ -334,48 +390,56 @@ export default {
             </div>
         </div>
 
-        <div class="grid grid-cols-5 grid gap-5 absolute top-270">
-            <div v-for="(product, index) in filteredProducts" :key="product.id">
-                <div
-                    class="w-70 h-95 border text-shadow-lg p-1 hover:scale-106 hover:shadow-xl/10 rounded-xl cursor-pointer">
-                    <img class="rounded-lg w-69 h-58" :src="product.image" alt="">
-                    <div class="mt-1 px-1">
-                        <h1 class="text-lg font-semi-bold">{{ product.name }}</h1>
-                        <div class="flex justify-between">
-                            <h2 class="text-xl">{{ product.price }}</h2>
+        <div class="w-full h-auto flex items-center justify-center ">
+            <div class="grid grid-cols-5 grid gap-5 absolute top-210  p-4">
+                <div v-for="(product, index) in filteredProducts" :key="product.id">
+                    <div
+                        class="w-70 h-95 border text-shadow-lg p-1 hover:scale-106 hover:shadow-xl/10 rounded-xl cursor-pointer">
+                        <img class="rounded-lg w-69 h-58" :src="product.image" alt="">
+                        <div class="mt-1 px-1">
+                            <h1 class="text-lg font-semi-bold">{{ product.name }}</h1>
+                            <div class="flex justify-between">
+                                <h2 class="text-xl">{{ product.price }}</h2>
+                            </div>
+                            <div class="flex">
+                                <svg class="w-6 h-6 text-gray-800 dark:text-yellow-300" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
+                                </svg>
+                                <svg class="w-6 h-6 text-gray-800 dark:text-yellow-300" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
+                                </svg>
+                                <svg class="w-6 h-6 text-gray-800 dark:text-yellow-300" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
+                                </svg>
+                            </div>
                         </div>
-                        <div class="flex">
-                            <svg class="w-6 h-6 text-gray-800 dark:text-yellow-300" aria-hidden="true"
-                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
-                                viewBox="0 0 24 24">
-                                <path
-                                    d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
-                            </svg>
-                            <svg class="w-6 h-6 text-gray-800 dark:text-yellow-300" aria-hidden="true"
-                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
-                                viewBox="0 0 24 24">
-                                <path
-                                    d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
-                            </svg>
-                            <svg class="w-6 h-6 text-gray-800 dark:text-yellow-300" aria-hidden="true"
-                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
-                                viewBox="0 0 24 24">
-                                <path
-                                    d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
-                            </svg>
-                            <div class="w-full">
+                        <div class="flex w-full">
+                            <div class="flex w-full gap-2">
                                 <svg @click="addToCart(index)"
-                                    class="w-50 cursor-pointer bg-blue-300 hover:bg-blue-200 h-10 border-2 mt-6 rounded-full text-gray-800 dark:text-black"
+                                    class="w-50 p-1 cursor-pointer bg-blue-300 hover:bg-sky-400 h-10 border-2 mt-2 rounded-full text-gray-800 dark:text-black"
                                     aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                     fill="none" viewBox="0 0 24 24">
                                     <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
                                         stroke-width="2"
                                         d="M4 4h1.5L8 16m0 0h8m-8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm.75-3H7.5M11 7H6.312M17 4v6m-3-3h6" />
                                 </svg>
+                                <svg class="w-50 p-1 cursor-pointer bg-red-500 hover:bg-sky-400 h-10 border-2 mt-2 rounded-full text-gray-800 dark:text-black"
+                                    aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    fill="none" viewBox="0 0 24 24">
+                                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="2" d="M5 11.917 9.724 16.5 19 7.5" />
+                                </svg>
                             </div>
-                            
                         </div>
-
                     </div>
                 </div>
             </div>

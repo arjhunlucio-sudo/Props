@@ -10,7 +10,7 @@ export default {
     Home,
     Modal,
     Cart,
-    History
+    History,
   },
   data() {
     return {
@@ -38,9 +38,8 @@ export default {
       this.history.push({ ...product })
     }
   }
-  
-}
 
+}
 </script>
 
 <template>
